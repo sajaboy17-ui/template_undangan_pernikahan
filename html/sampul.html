@@ -1,1 +1,67 @@
+<!-- HALAMAN SAMPUL (COVER) -->
+<section id="cover-page" class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-charcoal overflow-y-auto transition-all duration-700">
+  <div class="relative w-full max-w-[490px] my-auto mamasa-outer-frame mamasa-frame-slim shadow-[0_24px_70px_rgba(0,0,0,0.85)]">
+    <div class="mamasa-inner-gold-border relative bg-gradient-to-b from-[#1A1C21] via-[#141518] to-[#111215] px-5 py-8 sm:px-8 sm:py-10 text-center overflow-hidden">
 
+      <!-- Corner Ornaments -->
+      <div class="mamasa-corner-svg top-1.5 left-1.5" data-motif="corner"></div>
+      <div class="mamasa-corner-svg top-1.5 right-1.5 rotate-90" data-motif="corner"></div>
+      <div class="mamasa-corner-svg bottom-1.5 left-1.5 -rotate-90" data-motif="corner"></div>
+      <div class="mamasa-corner-svg bottom-1.5 right-1.5 rotate-180" data-motif="corner"></div>
+
+      <!-- Subtle Top Motif Strip -->
+      <div class="mx-auto mb-5 w-44 h-4 mamasa-strip-divider rounded-sm opacity-90"></div>
+
+      <p data-editable="cover_label" class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-goldLight/90 font-montserrat mb-2">
+        Undangan Pernikahan
+      </p>
+
+      <h1 data-editable="cover_couple" class="font-script text-5xl sm:text-6xl text-gold drop-shadow-[0_3px_12px_rgba(212,175,55,0.25)] leading-tight my-1">
+        Yusman &amp; Novita
+      </h1>
+
+      <p data-editable="cover_date" class="font-cormorant text-base sm:text-lg tracking-[0.14em] text-creamWhite/90 uppercase mt-2 mb-6">
+        Sabtu, 12 Desember 2026 &bull; Mamasa
+      </p>
+
+      <!-- Couple Portrait Frame -->
+      <div class="relative mx-auto w-44 h-56 sm:w-48 sm:h-60 mb-6 p-1.5 rounded-t-[95px] rounded-b-2xl bg-gradient-to-b from-goldLight via-gold to-goldDark shadow-[0_12px_30px_rgba(0,0,0,0.65)]">
+        <div class="w-full h-full rounded-t-[90px] rounded-b-xl overflow-hidden bg-slateDark relative group">
+          <img id="cover-photo-img" data-photo="cover" src="images/couple-cover.svg" alt="Yusman & Novita" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+          <div class="photo-edit-overlay hidden absolute inset-0 bg-black/60 flex-col items-center justify-center text-xs text-goldLight cursor-pointer">
+            <span class="text-lg mb-1">&#128247;</span>
+            <span>Ganti Foto Sampul</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Guest Recipient Box -->
+      <div class="mx-auto max-w-xs rounded-xl bg-slateCard/80 border border-gold/30 px-4 py-3 mb-6 backdrop-blur-sm">
+        <p data-editable="cover_guest_prefix" class="text-[11px] text-creamWhite/70 tracking-wider uppercase mb-0.5">
+          Kepada Yth. Bapak/Ibu/Saudara/i
+        </p>
+        <p id="guest-name-display" data-editable="cover_guest_name" class="font-serifDisplay text-base sm:text-lg font-semibold text-goldLight">
+          Tamu Undangan Terhormat
+        </p>
+        <p data-editable="cover_place_note" class="text-[11px] text-creamWhite/60 mt-0.5">
+          Di Tempat &bull; Mamasa, Sulawesi Barat
+        </p>
+      </div>
+
+      <!-- Ornate Plaque + Wing "BUKA UNDANGAN" Button (Gold Text & Thick Gold Border) -->
+      <div class="flex items-center justify-center my-2">
+        <button id="btn-open-invitation" type="button" class="mamasa-open-plaque-btn group relative inline-flex items-center justify-center focus:outline-none cursor-pointer select-none" aria-label="Buka Undangan">
+          <span class="plaque-wing plaque-wing-left" aria-hidden="true"></span>
+          <span class="plaque-body">
+            <span class="plaque-inner-frame">
+              <span data-editable="cover_btn_text" class="plaque-label">BUKA UNDANGAN</span>
+            </span>
+          </span>
+          <span class="plaque-wing plaque-wing-right" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="mx-auto mt-6 w-44 h-4 mamasa-strip-divider rounded-sm opacity-90"></div>
+    </div>
+  </div>
+</section>
