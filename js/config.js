@@ -1,1 +1,87 @@
-
+window.WEDDING_CONFIG = {
+  version: "1.0.0",
+  storageKey: "yusman_novita_mamasa_v1_state",
+  adminPass: "yusman1212",
+  weddingDateISO: "2026-12-12T09:00:00+08:00",
+  defaults: {
+    texts: {
+      cover_label: "Undangan Pernikahan",
+      cover_couple: "Yusman & Novita",
+      cover_date: "Sabtu, 12 Desember 2026 • Mamasa",
+      cover_guest_prefix: "Kepada Yth. Bapak/Ibu/Saudara/i",
+      cover_guest_name: "Tamu Undangan Terhormat",
+      cover_place_note: "Di Tempat • Mamasa, Sulawesi Barat",
+      cover_btn_text: "BUKA UNDANGAN",
+      f1_bismillah: "Salam Hangat & Penuh Syukur",
+      f1_intro: "Dengan memohon rahmat dan berkat Tuhan Yang Maha Esa, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara pernikahan putra-putri kami:",
+      groom_name: "Yusman",
+      groom_full: "Yusman, S.Kom",
+      groom_parents: "Putra dari Bapak Antonius & Ibu Margaretha",
+      groom_origin: "Mamasa, Sulawesi Barat",
+      bride_name: "Novita",
+      bride_full: "Novita Sari, S.Pd",
+      bride_parents: "Putri dari Bapak Petrus & Ibu Elisabeth",
+      bride_origin: "Mamasa, Sulawesi Barat",
+      f2_heading: "Makna Kebersamaan",
+      f2_quote: "“Demikianlah mereka bukan lagi dua, melainkan satu. Karena itu, apa yang telah dipersatukan Allah, tidak boleh diceraikan manusia.”",
+      f2_source: "— Pesan Kasih & Komitmen Keluarga",
+      f3_label: "Rangkaian Acara",
+      f3_title: "Sabtu, 12 Desember 2026",
+      f3_akad_title: "Pemberkatan Nikah",
+      f3_akad_time: "🕒 Pukul 09.00 WITA – Selesai",
+      f3_akad_loc: "Gedung Serbaguna / Gereja Setempat, Kec. Mamasa, Kab. Mamasa, Sulawesi Barat",
+      f3_resepsi_title: "Resepsi Pernikahan",
+      f3_resepsi_time: "🕒 Pukul 13.00 WITA – Selesai",
+      f3_resepsi_loc: "Jl. Poros Mamasa, Kota Mamasa, Kab. Mamasa, Sulawesi Barat",
+      f3_maps_label: "Buka Lokasi di Google Maps",
+      f4_label: "Perjalanan Kami",
+      f4_title: "Kisah Cinta Yusman & Novita",
+      f4_s1_title: "Awal Pertemuan",
+      f4_s1_desc: "Dari perkenalan sederhana yang penuh kehangatan, kami belajar saling memahami nilai keluarga, kesabaran, dan tujuan hidup bersama.",
+      f4_s2_title: "Komitmen & Lamaran",
+      f4_s2_desc: "Dengan restu kedua orang tua dan keluarga besar di Mamasa, kami meneguhkan hati untuk melangkah ke jenjang pernikahan.",
+      f4_s3_title: "12 Desember 2026",
+      f4_s3_desc: "Hari bersejarah tempat kami menyatukan janji suci dan memulai babak rumah tangga baru yang penuh berkat.",
+      f5_label: "Momen Spesial",
+      f5_title: "Galeri Prewedding",
+      f6_label: "Amplop Digital",
+      f6_title: "Tanda Kasih",
+      f6_desc: "Doa restu Anda merupakan karunia terindah bagi kami. Jika berkenan berbagi tanda kasih, dapat disalurkan melalui rekening BRI berikut:",
+      bri_number: "0123-01-045678-50-2",
+      bri_holder: "a.n. Yusman / Novita Sari",
+      phone_groom: "+62 812-3456-7890",
+      phone_bride: "+62 852-9876-5432",
+      f7_label: "Buku Tamu Digital",
+      f7_title: "Ucapan & Doa Restu",
+      f7_closing: "Terima Kasih",
+      f7_couple_footer: "Yusman & Novita • Mamasa, 12 Desember 2026"
+    },
+    photos: {
+      cover: "images/couple-cover.svg",
+      groom: "images/groom-avatar.svg",
+      bride: "images/bride-avatar.svg",
+      gallery_1: "images/gallery-1.svg",
+      gallery_2: "images/gallery-2.svg",
+      gallery_3: "images/gallery-3.svg",
+      qris: "images/qr-bri.svg"
+    },
+    textStyles: {},
+    frames: {},
+    audio: {
+      mode: "preset",
+      presetKey: "romantic",
+      title: "Melodi Romantis Akustik (Default)",
+      url: "",
+      localDataUrl: "",
+      localFileName: "",
+      volume: 0.65
+    },
+    wishes: [
+      {
+        name: "Keluarga Besar Mamasa",
+        message: "Selamat menempuh hidup baru Yusman & Novita. Semoga rumah tangga selalu diberkati dan penuh sukacita.",
+        time: "12 Des 2026"
+      }
+    ]
+  }
+};
