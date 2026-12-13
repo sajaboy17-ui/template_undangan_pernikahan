@@ -1,1 +1,67 @@
 
+/* Gaya Mode Edit Admin & Gagang Resize "+" Ala Excel */
+body.is-admin-editing [data-editable] {
+  outline: 1px dashed rgba(212, 175, 55, 0.45);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+body.is-admin-editing [data-editable]:focus {
+  outline: 1.5px solid #F3E5AB;
+  background-color: rgba(212, 175, 55, 0.08);
+}
+
+body.is-admin-editing .photo-edit-overlay {
+  display: flex;
+}
+
+.frame-corner-trigger {
+  display: none;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 25;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: rgba(20, 21, 24, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.75);
+  color: #F3E5AB;
+  font-size: 13px;
+  line-height: 1;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+body.is-admin-editing .frame-corner-trigger {
+  display: inline-flex;
+}
+
+body.is-admin-editing [data-frame].is-frame-selected {
+  outline: 2px solid #D4AF37;
+  outline-offset: 2px;
+}
+
+/* Gagang "+" ala sel Excel di sudut kanan bawah frame aktif */
+.excel-plus-resize-handle {
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  z-index: 30;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #F3E5AB, #D4AF37);
+  color: #141518;
+  border: 1.5px solid #141518;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: nwse-resize;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.65);
+  user-select: none;
+}
