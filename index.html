@@ -1,1 +1,84 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan — Yusman &amp; Novita | 12 Desember 2026 (v1.0)</title>
 
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#141518',
+            slateDark: '#1E2025',
+            slateCard: '#252830',
+            gold: '#D4AF37',
+            goldLight: '#F3E5AB',
+            goldDark: '#99741A',
+            terracotta: '#9E3B24',
+            terracottaLight: '#B5472C',
+            terracottaDark: '#782A18',
+            ivory: '#F6EFE0',
+            goldenTan: '#C9A46B',
+            umber: '#4A2515',
+            creamWhite: '#F8F9FA',
+          },
+          fontFamily: {
+            serifDisplay: ['"Playfair Display"', 'Georgia', 'serif'],
+            cormorant: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            sansClean: ['"Plus Jakarta Sans"', '"Montserrat"', 'sans-serif'],
+            montserrat: ['"Montserrat"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/motifs.css" />
+  <link rel="stylesheet" href="css/editor.css" />
+</head>
+<body class="bg-charcoal text-creamWhite font-sansClean antialiased selection:bg-gold/30 selection:text-goldLight overflow-x-hidden">
+
+  <!-- Slot Partial: Sampul / Cover -->
+  <div id="partial-sampul" data-partial="html/sampul.html"></div>
+
+  <!-- Slot Partial: Konten Utama (7 Frame Undangan) -->
+  <div id="partial-konten-utama" data-partial="html/konten-utama.html"></div>
+
+  <!-- Slot Partial: Navigasi Bawah & Kontrol Audio -->
+  <div id="partial-navigasi" data-partial="html/navigasi.html"></div>
+
+  <!-- Slot Partial: Modal Login & Panel Admin Editor -->
+  <div id="partial-admin-editor" data-partial="html/admin-editor.html"></div>
+
+  <!-- Hidden Audio & File Inputs -->
+  <audio id="bg-music" loop preload="auto"></audio>
+  <input type="file" id="photo-file-input" accept="image/*" class="hidden" />
+  <input type="file" id="bgm-local-file-input" accept=".mp3,.wav,.ogg,.m4a,.aac,.flac,audio/*" class="hidden" />
+
+  <!-- Toast Notification -->
+  <div id="toast-bar" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-[120] px-4 py-2 rounded-full bg-slateCard/95 border border-gold/50 text-goldLight text-xs font-medium shadow-2xl opacity-0 pointer-events-none transition-all duration-300 backdrop-blur-md">
+    Tersimpan
+  </div>
+
+  <!-- Modular JavaScript Modules -->
+  <script src="js/config.js"></script>
+  <script src="js/motifs.js"></script>
+  <script src="js/partials-loader.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
