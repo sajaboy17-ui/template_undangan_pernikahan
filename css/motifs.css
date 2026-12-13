@@ -1,0 +1,51 @@
+/* Bingkai & Motif Geometris Mamasa (Terakota + Gading + Keemasan Halus) */
+.mamasa-outer-frame {
+  padding: 18px;
+  border-radius: 22px;
+  border: 2px solid #D4AF37;
+  background-color: #9E3B24;
+  background-image:
+    linear-gradient(45deg, rgba(212, 175, 55, 0.22) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(246, 239, 224, 0.28) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(201, 164, 107, 0.35) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(120, 42, 24, 0.55) 75%);
+  background-size: 18px 18px;
+  background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+  box-shadow: inset 0 0 0 1.5px #F3E5AB;
+}
+
+@media (max-width: 639px) {
+  .mamasa-outer-frame.mamasa-frame-slim {
+    padding: 14px;
+    border-radius: 18px;
+  }
+}
+
+.mamasa-inner-gold-border {
+  border-radius: 12px;
+  border: 1.5px solid rgba(212, 175, 55, 0.65);
+  box-shadow: inset 0 0 0 1px rgba(246, 239, 224, 0.22);
+}
+
+.mamasa-strip-divider {
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  background-color: #9E3B24;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(246, 239, 224, 0.35) 0px,
+      rgba(246, 239, 224, 0.35) 4px,
+      rgba(212, 175, 55, 0.45) 4px,
+      rgba(212, 175, 55, 0.45) 8px,
+      rgba(120, 42, 24, 0.65) 8px,
+      rgba(120, 42, 24, 0.65) 12px
+    );
+}
+
+.mamasa-corner-svg {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  pointer-events: none;
+  z-index: 5;
+}
