@@ -1,0 +1,198 @@
+<!-- MODAL LOGIN ADMIN -->
+<div id="admin-login-modal" class="hidden fixed inset-0 z-[100] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+  <div class="w-full max-w-sm rounded-2xl bg-slateCard border border-gold/50 p-5 shadow-2xl">
+    <div class="flex items-center justify-between mb-3">
+      <h3 class="font-serifDisplay text-lg font-bold text-gold">Masuk Mode Admin</h3>
+      <button id="btn-close-login" type="button" class="text-creamWhite/60 hover:text-white text-lg leading-none cursor-pointer">&times;</button>
+    </div>
+    <p class="text-xs text-creamWhite/75 mb-3">Masukkan kata sandi admin untuk mengedit konten, tata letak, musik, dan ekspor file.</p>
+    <form id="admin-login-form" class="space-y-3">
+      <input id="admin-pass-input" type="password" placeholder="Kata sandi admin" class="w-full rounded-xl bg-charcoal border border-gold/35 px-3.5 py-2 text-sm text-creamWhite focus:outline-none focus:border-gold" />
+      <p id="admin-login-error" class="hidden text-xs text-red-400">Kata sandi salah.</p>
+      <button type="submit" class="w-full py-2 rounded-xl bg-gradient-to-r from-goldDark via-gold to-goldLight text-charcoal font-bold text-xs uppercase tracking-wider cursor-pointer">
+        Buka Mode Edit
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ADMIN TOP TOOLBAR -->
+<div id="admin-top-bar" class="hidden fixed top-3 left-1/2 -translate-x-1/2 z-[90] w-[96%] max-w-3xl rounded-2xl bg-slateCard/95 border border-gold/60 px-3 py-2 shadow-2xl backdrop-blur-md">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <div class="flex items-center gap-2">
+      <span class="px-2 py-0.5 rounded-md bg-gold text-charcoal font-bold text-[10px] uppercase">Admin Edit v1.0</span>
+      <span class="text-[11px] text-creamWhite/75 hidden sm:inline">Klik sudut &#9727; frame / blok teks untuk mengedit</span>
+    </div>
+    <div class="flex items-center gap-1.5 flex-wrap">
+      <button id="btn-open-bgm-modal" type="button" class="px-2.5 py-1.5 rounded-lg bg-charcoal border border-gold/40 text-goldLight text-xs hover:bg-gold/20 transition cursor-pointer">
+        &#127925; Backsound Musik
+      </button>
+      <button id="btn-export-html" type="button" class="px-2.5 py-1.5 rounded-lg bg-gradient-to-r from-goldDark via-gold to-goldLight text-charcoal font-semibold text-xs hover:brightness-105 transition cursor-pointer">
+        &#128190; Export index.html
+      </button>
+      <button id="btn-reset-all" type="button" class="px-2.5 py-1.5 rounded-lg bg-red-950/80 border border-red-500/40 text-red-200 text-xs hover:bg-red-900 transition cursor-pointer">
+        Reset
+      </button>
+      <button id="btn-exit-admin" type="button" class="px-2.5 py-1.5 rounded-lg bg-slateDark border border-creamWhite/25 text-creamWhite text-xs hover:bg-white/10 transition cursor-pointer">
+        Keluar
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- SCROLLABLE BACKSOUND MUSIC MANAGER MODAL -->
+<div id="bgm-modal" class="hidden fixed inset-0 z-[105] bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+  <div class="w-full max-w-lg max-h-[82vh] flex flex-col rounded-2xl bg-slateCard border border-gold/55 shadow-2xl overflow-hidden">
+    <!-- Sticky Header -->
+    <div class="flex items-center justify-between px-4 py-3 bg-charcoal border-b border-gold/25 shrink-0">
+      <h3 class="font-serifDisplay text-base sm:text-lg font-bold text-gold">&#127925; Pengaturan Backsound Musik</h3>
+      <button id="btn-close-bgm" type="button" class="text-creamWhite/70 hover:text-white text-xl leading-none cursor-pointer">&times;</button>
+    </div>
+
+    <!-- Scrollable Body -->
+    <div class="p-4 overflow-y-auto space-y-4 custom-scrollbar flex-1">
+      <div class="rounded-xl bg-charcoal/85 border border-gold/30 p-3">
+        <p class="text-[11px] uppercase tracking-wider text-goldLight/80">Musik Aktif Saat Ini</p>
+        <p id="bgm-active-title" class="text-sm font-semibold text-creamWhite mt-0.5">Melodi Romantis Akustik (Default)</p>
+        <p id="bgm-active-status" class="text-[11px] text-gold mt-0.5">Siap diputar</p>
+      </div>
+
+      <!-- Preset Melodies -->
+      <div>
+        <p class="text-xs font-semibold text-goldLight mb-2">Pilihan Melodi Bawaan (Klik untuk Mengaktifkan)</p>
+        <div id="bgm-preset-list" class="grid grid-cols-1 gap-2">
+          <button type="button" data-preset="romantic" class="bgm-preset-btn text-left px-3.5 py-2.5 rounded-xl bg-charcoal border border-gold/30 hover:border-gold text-xs text-creamWhite flex items-center justify-between cursor-pointer">
+            <span>&#127932; Melodi Romantis Akustik</span>
+            <span class="text-[10px] text-gold">Aktifkan</span>
+          </button>
+          <button type="button" data-preset="piano" class="bgm-preset-btn text-left px-3.5 py-2.5 rounded-xl bg-charcoal border border-gold/30 hover:border-gold text-xs text-creamWhite flex items-center justify-between cursor-pointer">
+            <span>&#127929; Piano Klasik Lembut</span>
+            <span class="text-[10px] text-gold">Aktifkan</span>
+          </button>
+          <button type="button" data-preset="harp" class="bgm-preset-btn text-left px-3.5 py-2.5 rounded-xl bg-charcoal border border-gold/30 hover:border-gold text-xs text-creamWhite flex items-center justify-between cursor-pointer">
+            <span>&#129688; Harpa &amp; Senar Hangat</span>
+            <span class="text-[10px] text-gold">Aktifkan</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Local Audio Upload -->
+      <div class="rounded-xl bg-charcoal/70 border border-gold/25 p-3.5 space-y-2">
+        <p class="text-xs font-semibold text-goldLight">Unggah Audio Lokal dari Perangkat</p>
+        <p class="text-[11px] text-creamWhite/65">Mendukung MP3, WAV, OGG, M4A, AAC, FLAC.</p>
+        <button id="btn-trigger-local-audio" type="button" class="w-full py-2 px-3 rounded-xl bg-gold/20 hover:bg-gold/30 border border-gold/50 text-goldLight text-xs font-semibold cursor-pointer">
+          &#128193; Pilih Audio Lokal
+        </button>
+        <p id="bgm-local-filename" class="text-[11px] text-creamWhite/75 truncate">Belum ada file lokal dipilih</p>
+      </div>
+
+      <!-- External Audio Link -->
+      <div class="rounded-xl bg-charcoal/70 border border-gold/25 p-3.5 space-y-2">
+        <label for="bgm-url-input" class="block text-xs font-semibold text-goldLight">Tautan Audio Eksternal (URL MP3 / Audio)</label>
+        <div class="flex gap-2">
+          <input id="bgm-url-input" type="url" placeholder="https://contoh.com/lagu-pernikahan.mp3" class="flex-1 rounded-xl bg-charcoal border border-gold/35 px-3 py-2 text-xs text-creamWhite focus:outline-none focus:border-gold" />
+          <button id="btn-apply-bgm-url" type="button" class="px-3.5 py-2 rounded-xl bg-gold text-charcoal font-bold text-xs cursor-pointer">
+            Pakai Link
+          </button>
+        </div>
+      </div>
+
+      <!-- Volume Slider -->
+      <div class="rounded-xl bg-charcoal/70 border border-gold/25 p-3.5">
+        <div class="flex items-center justify-between text-xs mb-1.5">
+          <span class="text-goldLight font-semibold">Volume Musik</span>
+          <span id="bgm-volume-label" class="text-creamWhite/80">65%</span>
+        </div>
+        <input id="bgm-volume-slider" type="range" min="0" max="100" value="65" class="w-full accent-amber-400 cursor-pointer" />
+      </div>
+    </div>
+
+    <!-- Sticky Footer -->
+    <div class="px-4 py-3 bg-charcoal border-t border-gold/25 flex items-center justify-between shrink-0">
+      <button id="btn-preview-bgm" type="button" class="px-3.5 py-1.5 rounded-lg bg-slateCard border border-gold/40 text-goldLight text-xs cursor-pointer">
+        &#9654;&#65039; Putar / Jeda Uji Coba
+      </button>
+      <button id="btn-done-bgm" type="button" class="px-4 py-1.5 rounded-lg bg-gradient-to-r from-goldDark via-gold to-goldLight text-charcoal font-bold text-xs cursor-pointer">
+        Selesai
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- CONTEXTUAL TEXT & RGB EDITOR POPOVER -->
+<div id="text-style-popover" class="hidden fixed bottom-20 right-3 z-[102] w-72 max-h-[65vh] overflow-y-auto rounded-2xl bg-slateCard/95 border border-gold/60 p-3.5 shadow-2xl backdrop-blur-md space-y-3 custom-scrollbar">
+  <div class="flex items-center justify-between border-b border-gold/20 pb-2">
+    <span class="text-xs font-bold text-gold">Edit Teks &amp; Warna RGB</span>
+    <button id="btn-close-text-pop" type="button" class="text-creamWhite/70 hover:text-white text-base leading-none cursor-pointer">&times;</button>
+  </div>
+
+  <div>
+    <label class="block text-[11px] text-creamWhite/75 mb-1">Jenis Font</label>
+    <select id="edit-font-family" class="w-full rounded-lg bg-charcoal border border-gold/35 px-2.5 py-1.5 text-xs text-creamWhite">
+      <option value="">Default Elemen</option>
+      <option value="'Playfair Display', Georgia, serif">Playfair Display</option>
+      <option value="'Cormorant Garamond', Georgia, serif">Cormorant Garamond</option>
+      <option value="'Great Vibes', cursive">Great Vibes (Script)</option>
+      <option value="'Plus Jakarta Sans', sans-serif">Plus Jakarta Sans</option>
+      <option value="'Montserrat', sans-serif">Montserrat</option>
+    </select>
+  </div>
+
+  <div class="grid grid-cols-2 gap-2">
+    <div>
+      <label class="block text-[11px] text-creamWhite/75 mb-1">Ukuran (px)</label>
+      <input id="edit-font-size" type="number" min="10" max="96" placeholder="Auto" class="w-full rounded-lg bg-charcoal border border-gold/35 px-2.5 py-1 text-xs text-creamWhite" />
+    </div>
+    <div>
+      <label class="block text-[11px] text-creamWhite/75 mb-1">Warna Teks</label>
+      <input id="edit-text-color" type="color" value="#F8F9FA" class="w-full h-8 rounded-lg bg-charcoal border border-gold/35 cursor-pointer" />
+    </div>
+  </div>
+
+  <div>
+    <label class="block text-[11px] text-creamWhite/75 mb-1">Latar Belakang Teks (RGB)</label>
+    <div class="grid grid-cols-3 gap-1.5 text-[10px]">
+      <input id="rgb-r" type="number" min="0" max="255" placeholder="R" class="rounded bg-charcoal border border-gold/30 px-2 py-1 text-creamWhite" />
+      <input id="rgb-g" type="number" min="0" max="255" placeholder="G" class="rounded bg-charcoal border border-gold/30 px-2 py-1 text-creamWhite" />
+      <input id="rgb-b" type="number" min="0" max="255" placeholder="B" class="rounded bg-charcoal border border-gold/30 px-2 py-1 text-creamWhite" />
+    </div>
+  </div>
+
+  <div class="flex items-center gap-1.5 pt-1">
+    <button id="btn-toggle-bold" type="button" class="flex-1 py-1.5 rounded-lg bg-charcoal border border-gold/35 text-xs font-bold text-creamWhite cursor-pointer">B</button>
+    <button id="btn-toggle-italic" type="button" class="flex-1 py-1.5 rounded-lg bg-charcoal border border-gold/35 text-xs italic text-creamWhite cursor-pointer">I</button>
+    <button id="btn-clear-text-style" type="button" class="px-2.5 py-1.5 rounded-lg bg-red-950/70 border border-red-500/30 text-[11px] text-red-200 cursor-pointer">Reset</button>
+  </div>
+</div>
+
+<!-- CONTEXTUAL FRAME / FORM INSPECTOR POPOVER -->
+<div id="frame-inspector-popover" class="hidden fixed bottom-20 left-3 z-[102] w-72 rounded-2xl bg-slateCard/95 border border-gold/60 p-3.5 shadow-2xl backdrop-blur-md space-y-2.5">
+  <div class="flex items-center justify-between border-b border-gold/20 pb-1.5">
+    <span id="frame-inspector-title" class="text-xs font-bold text-gold">Pengaturan Frame</span>
+    <button id="btn-close-frame-pop" type="button" class="text-creamWhite/70 hover:text-white text-base leading-none cursor-pointer">&times;</button>
+  </div>
+  <p class="text-[11px] text-creamWhite/75">
+    Seret gagang <strong class="text-goldLight">+</strong> di pojok kanan bawah untuk mengubah ukuran, atau atur nilai di bawah ini:
+  </p>
+  <div class="grid grid-cols-2 gap-2 text-xs">
+    <div>
+      <label class="block text-[10px] text-creamWhite/70 mb-0.5">Geser X (px)</label>
+      <input id="frame-pos-x" type="number" step="5" value="0" class="w-full rounded bg-charcoal border border-gold/35 px-2 py-1 text-xs text-creamWhite" />
+    </div>
+    <div>
+      <label class="block text-[10px] text-creamWhite/70 mb-0.5">Geser Y (px)</label>
+      <input id="frame-pos-y" type="number" step="5" value="0" class="w-full rounded bg-charcoal border border-gold/35 px-2 py-1 text-xs text-creamWhite" />
+    </div>
+    <div>
+      <label class="block text-[10px] text-creamWhite/70 mb-0.5">Lebar (px / auto)</label>
+      <input id="frame-width-px" type="number" min="140" max="900" placeholder="Auto" class="w-full rounded bg-charcoal border border-gold/35 px-2 py-1 text-xs text-creamWhite" />
+    </div>
+    <div>
+      <label class="block text-[10px] text-creamWhite/70 mb-0.5">Tinggi (px / auto)</label>
+      <input id="frame-height-px" type="number" min="80" max="1200" placeholder="Auto" class="w-full rounded bg-charcoal border border-gold/35 px-2 py-1 text-xs text-creamWhite" />
+    </div>
+  </div>
+  <button id="btn-reset-single-frame" type="button" class="w-full py-1.5 rounded-lg bg-charcoal border border-gold/35 text-[11px] text-goldLight hover:bg-gold/15 cursor-pointer">
+    Reset Ukuran &amp; Posisi Frame Ini
+  </button>
+</div>
